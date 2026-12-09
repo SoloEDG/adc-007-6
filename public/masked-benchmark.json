@@ -1,0 +1,268 @@
+{
+  "schema": 1,
+  "engine": "Python standard library CPU float64, explicit-mask dense tanh + linear, synchronous SGD",
+  "environment": {
+    "python": "3.11.2",
+    "platform": "Linux-7.2.12-orbstack-00394-gbecdd6130068-aarch64-with-glibc2.36",
+    "machine": "aarch64"
+  },
+  "workload": {
+    "samples": 257,
+    "inputs": 8,
+    "hidden": 12,
+    "microbatch": 16,
+    "seed_parameters": 7,
+    "seed_samples": 19,
+    "learning_rate": 0.03,
+    "configured_missing_probabilities": [
+      0.0,
+      0.1,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ]
+  },
+  "memory_scope": "Python allocations of one train_masked_step including returned masks; excludes interpreter, input and initial parameters; measured separately from wall clock",
+  "ratio_reports": {
+    "0.0": {
+      "wall_ms": [
+        2.742263,
+        2.723097,
+        2.722347,
+        2.703263,
+        2.697388,
+        2.715555,
+        2.701721
+      ],
+      "median_wall_ms": 2.715555,
+      "python_traced_peak_bytes": 57540,
+      "python_traced_peak_samples_bytes": [
+        57540,
+        57540,
+        57540,
+        57540,
+        57540,
+        57540,
+        57540
+      ],
+      "reference_max_abs_error": {
+        "outputs": 2.7755575615628914e-17,
+        "gradients": 2.7755575615628914e-17,
+        "parameters": 4.336808689942018e-19
+      },
+      "fill_value_max_drift": {
+        "outputs": 0.0,
+        "gradients": 0.0,
+        "parameters": 0.0
+      },
+      "observed_feature_slots": 2056,
+      "missing_feature_slots": 0,
+      "total_feature_slots": 2056,
+      "observed_missing_ratio": 0.0,
+      "fully_missing_sample_count": 0,
+      "peak_ratio_vs_fully_observed": 1.0
+    },
+    "0.1": {
+      "wall_ms": [
+        2.627388,
+        2.587722,
+        2.595013,
+        2.598221,
+        2.584055,
+        2.597679,
+        2.584804
+      ],
+      "median_wall_ms": 2.595013,
+      "python_traced_peak_bytes": 57372,
+      "python_traced_peak_samples_bytes": [
+        57372,
+        57372,
+        57372,
+        57372,
+        57372,
+        57372,
+        57372
+      ],
+      "reference_max_abs_error": {
+        "outputs": 2.7755575615628914e-17,
+        "gradients": 4.163336342344337e-17,
+        "parameters": 1.3877787807814457e-17
+      },
+      "fill_value_max_drift": {
+        "outputs": 0.0,
+        "gradients": 0.0,
+        "parameters": 0.0
+      },
+      "observed_feature_slots": 1842,
+      "missing_feature_slots": 214,
+      "total_feature_slots": 2056,
+      "observed_missing_ratio": 0.10408560311284047,
+      "fully_missing_sample_count": 0,
+      "peak_ratio_vs_fully_observed": 0.997080291970803
+    },
+    "0.25": {
+      "wall_ms": [
+        2.53768,
+        2.549304,
+        2.535805,
+        2.566304,
+        2.524887,
+        2.557221,
+        2.529804
+      ],
+      "median_wall_ms": 2.53768,
+      "python_traced_peak_bytes": 57372,
+      "python_traced_peak_samples_bytes": [
+        57372,
+        57372,
+        57372,
+        57372,
+        57372,
+        57372,
+        57372
+      ],
+      "reference_max_abs_error": {
+        "outputs": 2.7755575615628914e-17,
+        "gradients": 2.7755575615628914e-17,
+        "parameters": 6.938893903907228e-18
+      },
+      "fill_value_max_drift": {
+        "outputs": 0.0,
+        "gradients": 0.0,
+        "parameters": 0.0
+      },
+      "observed_feature_slots": 1529,
+      "missing_feature_slots": 527,
+      "total_feature_slots": 2056,
+      "observed_missing_ratio": 0.25632295719844356,
+      "fully_missing_sample_count": 0,
+      "peak_ratio_vs_fully_observed": 0.997080291970803
+    },
+    "0.5": {
+      "wall_ms": [
+        2.170469,
+        2.161094,
+        2.155928,
+        2.18076,
+        2.158094,
+        2.203469,
+        2.151052
+      ],
+      "median_wall_ms": 2.161094,
+      "python_traced_peak_bytes": 57372,
+      "python_traced_peak_samples_bytes": [
+        57372,
+        57372,
+        57372,
+        57372,
+        57372,
+        57372,
+        57372
+      ],
+      "reference_max_abs_error": {
+        "outputs": 2.7755575615628914e-17,
+        "gradients": 2.0816681711721685e-17,
+        "parameters": 8.673617379884035e-19
+      },
+      "fill_value_max_drift": {
+        "outputs": 0.0,
+        "gradients": 0.0,
+        "parameters": 0.0
+      },
+      "observed_feature_slots": 994,
+      "missing_feature_slots": 1062,
+      "total_feature_slots": 2056,
+      "observed_missing_ratio": 0.5165369649805448,
+      "fully_missing_sample_count": 0,
+      "peak_ratio_vs_fully_observed": 0.997080291970803
+    },
+    "0.75": {
+      "wall_ms": [
+        1.819384,
+        1.820259,
+        1.814218,
+        1.842468,
+        1.849467,
+        1.846509,
+        1.840926
+      ],
+      "median_wall_ms": 1.840926,
+      "python_traced_peak_bytes": 57628,
+      "python_traced_peak_samples_bytes": [
+        57628,
+        57628,
+        57628,
+        57628,
+        57628,
+        57628,
+        57628
+      ],
+      "reference_max_abs_error": {
+        "outputs": 2.7755575615628914e-17,
+        "gradients": 2.7755575615628914e-17,
+        "parameters": 0.0
+      },
+      "fill_value_max_drift": {
+        "outputs": 0.0,
+        "gradients": 0.0,
+        "parameters": 0.0
+      },
+      "observed_feature_slots": 491,
+      "missing_feature_slots": 1565,
+      "total_feature_slots": 2056,
+      "observed_missing_ratio": 0.7611867704280155,
+      "fully_missing_sample_count": 28,
+      "peak_ratio_vs_fully_observed": 1.0015293708724367
+    },
+    "1.0": {
+      "wall_ms": [
+        1.416798,
+        1.430757,
+        1.433174,
+        1.466341,
+        1.442049,
+        1.437882,
+        1.499715
+      ],
+      "median_wall_ms": 1.437882,
+      "python_traced_peak_bytes": 57188,
+      "python_traced_peak_samples_bytes": [
+        57188,
+        57188,
+        57188,
+        57188,
+        57188,
+        57188,
+        57188
+      ],
+      "reference_max_abs_error": {
+        "outputs": 0.0,
+        "gradients": 2.7755575615628914e-17,
+        "parameters": 0.0
+      },
+      "fill_value_max_drift": {
+        "outputs": 0.0,
+        "gradients": 0.0,
+        "parameters": 0.0
+      },
+      "observed_feature_slots": 0,
+      "missing_feature_slots": 2056,
+      "total_feature_slots": 2056,
+      "observed_missing_ratio": 1.0,
+      "fully_missing_sample_count": 257,
+      "peak_ratio_vs_fully_observed": 0.9938825165102537
+    }
+  },
+  "fully_missing_output": [
+    -0.06413745966594692,
+    -0.06413745966594692,
+    -0.06413745966594692,
+    -0.06413745966594692
+  ],
+  "source_sha256": {
+    "training.py": "b67b5eba02b44e0010cfa35676d76553eb2b46ebb6c27c8d97ebd57de6f73b88",
+    "masked.py": "c4b7d9e200ce7351d33172f063b39ed55d95d622d508feaa12e53ecaa5223dd7",
+    "masked_benchmark.py": "915dfc5e3a3cb2bd0cf39aa63eaf5f92450ebfaf1d0254a04d0db29d94854976"
+  }
+}
